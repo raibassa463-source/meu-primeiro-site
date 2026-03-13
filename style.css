@@ -1,0 +1,87 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: grid;
+    grid-template-areas: 
+       "menu cabecalho"
+       "menu principal";
+    grid-template-columns: 200px 1fr;
+    gap: 10px;
+    width: 100%;
+    max-width: 1200px;
+    min-height: 100vh;
+    background-color: white;
+}
+
+.menu-lateral{
+    grid-area: menu;
+    background-color: #f0f0f0;
+    padding: 15px;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-lateral li {
+    margin: 10px 0;
+}
+
+
+.menu-lateral a {
+    text-decoration: none;
+    color: #333;
+}
+
+.cabecalho {
+    grid-area: cabecalho ;
+    background: linear-gradient(90deg,  #080808, #484448,#b7a6a6 );
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-animate {
+    background-color: #fff;
+    color: #007bff;
+    border: 2px solid #007bff;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+.btn-animate :hover{
+    background-color: #080808;
+    color:#333;
+    transform: scale(1.05);
+}
+
+.principal {
+    grid-area:principal;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+}
+
+.content-box {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    text-aling: center;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
